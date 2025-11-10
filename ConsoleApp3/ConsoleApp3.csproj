@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <StartupObject></StartupObject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Task 5\**" />
+    <EmbeddedResource Remove="Task 5\**" />
+    <None Remove="Task 5\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="Array.cs" />
+    <Compile Remove="SumLoop.cs" />
+    <Compile Remove="WhileLoop.cs" />
+  </ItemGroup>
+
+</Project>
